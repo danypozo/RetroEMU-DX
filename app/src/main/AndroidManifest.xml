@@ -1,0 +1,262 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Network permissions for downloading Libretro official cores from Libretro Buildbot -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+
+    <!-- Haptic feedback vibration for tactile controls -->
+    <uses-permission android:name="android.permission.VIBRATE" />
+
+    <!-- Storage permissions for legacy and modern Android devices (e.g. Odin, Retroid, SD Cards & ES-DE frontend) -->
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+        android:maxSdkVersion="29"
+        tools:ignore="ScopedStorage" />
+    <uses-permission android:name="android.permission.MANAGE_EXTERNAL_STORAGE"
+        tools:ignore="ScopedStorage" />
+
+    <!-- Battery optimization exemption and wake lock to ensure background scraper operation -->
+    <uses-permission android:name="android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS" />
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC" />
+
+    <!-- Ensure the app never requests package installation / unknown app sources permission -->
+    <uses-permission
+        android:name="android.permission.REQUEST_INSTALL_PACKAGES"
+        tools:node="remove" />
+
+    <application
+        android:name="com.example.EmulatorApp"
+        android:allowBackup="false"
+        android:fullBackupContent="false"
+        android:hardwareAccelerated="true"
+        android:dataExtractionRules="@null"
+        tools:replace="android:allowBackup,android:fullBackupContent"
+        android:requestLegacyExternalStorage="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.MyApplication">
+        <activity
+            android:name="com.example.MainActivity"
+            android:exported="true"
+            android:hardwareAccelerated="true"
+            android:label="@string/app_name"
+            android:launchMode="singleTask"
+            android:screenOrientation="unspecified"
+            android:configChanges="orientation|screenSize|screenLayout|keyboardHidden|smallestScreenSize"
+            android:theme="@style/Theme.MyApplication">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+
+            <!-- ES-DE, Pegasus, Daijisho & Frontend Intent Filter (VIEW ROM) -->
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="content" />
+                <data android:scheme="file" />
+                <data android:mimeType="application/octet-stream" />
+                <data android:mimeType="application/x-zip-compressed" />
+                <data android:mimeType="application/zip" />
+                <data android:mimeType="application/x-7z-compressed" />
+                <data android:mimeType="*/*" />
+            </intent-filter>
+
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="content" />
+                <data android:scheme="file" />
+                <data android:host="*" />
+                <data android:pathPattern=".*\\.32x" />
+                <data android:pathPattern=".*\\.32X" />
+                <data android:pathPattern=".*\\.bin" />
+                <data android:pathPattern=".*\\.BIN" />
+                <data android:pathPattern=".*\\.nes" />
+                <data android:pathPattern=".*\\.NES" />
+                <data android:pathPattern=".*\\.fds" />
+                <data android:pathPattern=".*\\.FDS" />
+                <data android:pathPattern=".*\\.gba" />
+                <data android:pathPattern=".*\\.GBA" />
+                <data android:pathPattern=".*\\.gb" />
+                <data android:pathPattern=".*\\.GB" />
+                <data android:pathPattern=".*\\.gbc" />
+                <data android:pathPattern=".*\\.GBC" />
+                <data android:pathPattern=".*\\.sfc" />
+                <data android:pathPattern=".*\\.SFC" />
+                <data android:pathPattern=".*\\.smc" />
+                <data android:pathPattern=".*\\.SMC" />
+                <data android:pathPattern=".*\\.msu" />
+                <data android:pathPattern=".*\\.MSU" />
+                <data android:pathPattern=".*\\.md" />
+                <data android:pathPattern=".*\\.MD" />
+                <data android:pathPattern=".*\\.gen" />
+                <data android:pathPattern=".*\\.GEN" />
+                <data android:pathPattern=".*\\.smd" />
+                <data android:pathPattern=".*\\.SMD" />
+                <data android:pathPattern=".*\\.gg" />
+                <data android:pathPattern=".*\\.GG" />
+                <data android:pathPattern=".*\\.sms" />
+                <data android:pathPattern=".*\\.SMS" />
+                <data android:pathPattern=".*\\.pce" />
+                <data android:pathPattern=".*\\.PCE" />
+                <data android:pathPattern=".*\\.sgx" />
+                <data android:pathPattern=".*\\.SGX" />
+                <data android:pathPattern=".*\\.ngp" />
+                <data android:pathPattern=".*\\.NGP" />
+                <data android:pathPattern=".*\\.ngc" />
+                <data android:pathPattern=".*\\.NGC" />
+                <data android:pathPattern=".*\\.ngpc" />
+                <data android:pathPattern=".*\\.NGPC" />
+                <data android:pathPattern=".*\\.ws" />
+                <data android:pathPattern=".*\\.WS" />
+                <data android:pathPattern=".*\\.wsc" />
+                <data android:pathPattern=".*\\.WSC" />
+                <data android:pathPattern=".*\\.a26" />
+                <data android:pathPattern=".*\\.A26" />
+                <data android:pathPattern=".*\\.a52" />
+                <data android:pathPattern=".*\\.A52" />
+                <data android:pathPattern=".*\\.a78" />
+                <data android:pathPattern=".*\\.A78" />
+                <data android:pathPattern=".*\\.lnx" />
+                <data android:pathPattern=".*\\.LNX" />
+                <data android:pathPattern=".*\\.n64" />
+                <data android:pathPattern=".*\\.N64" />
+                <data android:pathPattern=".*\\.z64" />
+                <data android:pathPattern=".*\\.Z64" />
+                <data android:pathPattern=".*\\.v64" />
+                <data android:pathPattern=".*\\.V64" />
+                <data android:pathPattern=".*\\.chd" />
+                <data android:pathPattern=".*\\.CHD" />
+                <data android:pathPattern=".*\\.cue" />
+                <data android:pathPattern=".*\\.CUE" />
+                <data android:pathPattern=".*\\.iso" />
+                <data android:pathPattern=".*\\.ISO" />
+                <data android:pathPattern=".*\\.pbp" />
+                <data android:pathPattern=".*\\.PBP" />
+                <data android:pathPattern=".*\\.cdi" />
+                <data android:pathPattern=".*\\.CDI" />
+                <data android:pathPattern=".*\\.gdi" />
+                <data android:pathPattern=".*\\.GDI" />
+                <data android:pathPattern=".*\\.m3u" />
+                <data android:pathPattern=".*\\.M3U" />
+                <data android:pathPattern=".*\\.sg" />
+                <data android:pathPattern=".*\\.SG" />
+                <data android:pathPattern=".*\\.sc" />
+                <data android:pathPattern=".*\\.SC" />
+                <data android:pathPattern=".*\\.sf7" />
+                <data android:pathPattern=".*\\.SF7" />
+                <data android:pathPattern=".*\\.rom" />
+                <data android:pathPattern=".*\\.ROM" />
+                <data android:pathPattern=".*\\.nds" />
+                <data android:pathPattern=".*\\.NDS" />
+                <data android:pathPattern=".*\\.dsi" />
+                <data android:pathPattern=".*\\.DSI" />
+                <data android:pathPattern=".*\\.ids" />
+                <data android:pathPattern=".*\\.IDS" />
+                <data android:pathPattern=".*\\.3ds" />
+                <data android:pathPattern=".*\\.3DS" />
+                <data android:pathPattern=".*\\.cia" />
+                <data android:pathPattern=".*\\.CIA" />
+                <data android:pathPattern=".*\\.cxi" />
+                <data android:pathPattern=".*\\.CXI" />
+                <data android:pathPattern=".*\\.cci" />
+                <data android:pathPattern=".*\\.CCI" />
+                <data android:pathPattern=".*\\.3dsx" />
+                <data android:pathPattern=".*\\.3DSX" />
+                <data android:pathPattern=".*\\.app" />
+                <data android:pathPattern=".*\\.APP" />
+                <data android:pathPattern=".*\\.axf" />
+                <data android:pathPattern=".*\\.AXF" />
+                <data android:pathPattern=".*\\.cso" />
+                <data android:pathPattern=".*\\.CSO" />
+                <data android:pathPattern=".*\\.elf" />
+                <data android:pathPattern=".*\\.ELF" />
+                <data android:pathPattern=".*\\.prx" />
+                <data android:pathPattern=".*\\.PRX" />
+                <data android:pathPattern=".*\\.rvz" />
+                <data android:pathPattern=".*\\.RVZ" />
+                <data android:pathPattern=".*\\.gcz" />
+                <data android:pathPattern=".*\\.GCZ" />
+                <data android:pathPattern=".*\\.ciso" />
+                <data android:pathPattern=".*\\.CISO" />
+                <data android:pathPattern=".*\\.gcm" />
+                <data android:pathPattern=".*\\.GCM" />
+                <data android:pathPattern=".*\\.dol" />
+                <data android:pathPattern=".*\\.DOL" />
+                <data android:pathPattern=".*\\.wia" />
+                <data android:pathPattern=".*\\.WIA" />
+                <data android:pathPattern=".*\\.wbfs" />
+                <data android:pathPattern=".*\\.WBFS" />
+                <data android:pathPattern=".*\\.wad" />
+                <data android:pathPattern=".*\\.WAD" />
+                <data android:pathPattern=".*\\.lst" />
+                <data android:pathPattern=".*\\.LST" />
+                <data android:pathPattern=".*\\.dat" />
+                <data android:pathPattern=".*\\.DAT" />
+                <data android:pathPattern=".*\\.ccd" />
+                <data android:pathPattern=".*\\.CCD" />
+                <data android:pathPattern=".*\\.pcm" />
+                <data android:pathPattern=".*\\.PCM" />
+                <data android:pathPattern=".*\\.gchd" />
+                <data android:pathPattern=".*\\.GCHD" />
+                <data android:pathPattern=".*\\.zip" />
+                <data android:pathPattern=".*\\.ZIP" />
+                <data android:pathPattern=".*\\.7z" />
+                <data android:pathPattern=".*\\.7Z" />
+            </intent-filter>
+        </activity>
+
+        <!-- Alias for external frontends invoking com.retroemudx.app/.MainActivity -->
+        <activity-alias
+            android:name="com.retroemudx.app.MainActivity"
+            android:targetActivity="com.example.MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="content" />
+                <data android:scheme="file" />
+                <data android:mimeType="application/octet-stream" />
+                <data android:mimeType="application/x-zip-compressed" />
+                <data android:mimeType="application/zip" />
+                <data android:mimeType="application/x-7z-compressed" />
+                <data android:mimeType="*/*" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="content" />
+                <data android:scheme="file" />
+                <data android:host="*" />
+            </intent-filter>
+        </activity-alias>
+
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.fileprovider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+
+        <service
+            android:name="com.example.RomConversionService"
+            android:exported="false"
+            android:foregroundServiceType="dataSync" />
+    </application>
+
+</manifest>

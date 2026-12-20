@@ -1,0 +1,37 @@
+# PROMPT / ESPECIFICACIÓN PARA LA NUEVA APLICACIÓN (NextApp)
+
+## Objetivo de la Aplicación
+Crear una aplicación Android nativa en Kotlin y Jetpack Compose altamente especializada para integrarse con **ES-DE (EmulationStation Desktop Edition)** en Android, capaz de:
+1. **Detección Automática de Juegos Lanzados por ES-DE**: Capturar mediante Intents, BroadcastReceivers o ContentProviders el juego lanzado por ES-DE en tiempo real.
+2. **Aplicación Automática de Bezels al Vuelo**: Cargar y superponer instantáneamente el marco (bezel) correspondiente en pantalla adaptado a la resolución del dispositivo.
+3. **Scraper de Bezels de Sistema y Juegos**:
+   - Menú de scraping para descargar bezels de juegos individuales desde The Bezel Project y espejos.
+   - Sistema de descarga de bezels generales por consola / sistema (guardando como `$GAME$.png` y `<system>.png`).
+   - Algoritmo de descarga al vuelo ("on the fly") cuando se inicia un juego que no tiene bezel previo.
+4. **Combinación de Botones Definida por el Usuario para Salir**:
+   - Sistema de reasignación y combinación de botones (hotkeys, por ejemplo L1 + R1 + Start o Joystick Click + Select) para salir del emulador/juego de forma limpia y regresar a ES-DE.
+5. **Carga Dinámica de Configuración desde XML de ES-DE**:
+   - Leer e interpretar los ficheros XML de configuración de ES-DE (es_systems.xml, emulators.xml, etc.) para parsear automáticamente los intents, argumentos, rutas y reglas de emuladores.
+
+---
+
+## Arquitectura y Módulos Clave Requeridos
+
+### 1. Intents y Parser XML de ES-DE
+- Analizador DOM / SAX en Kotlin para parsear `es_systems.xml` y `emulators.xml`.
+- Receptor de Intents (`BroadcastReceiver` / `ContentResolver` / Activity Intent filter) para interceptar los parámetros con los que ES-DE lanza las ROMs (core, emulador, ruta de ROM, argumentos, system tag).
+
+### 2. Gestor de Bezels (`BoxartManager` y Overlay Engine)
+- Motor gráfico Compose / Canvas para renderizar bezels PNG con transparencia central sobre el emulador o contenido del juego.
+- Lógica de búsqueda jerárquica: bezel específico de ROM -> bezel genérico de sistema (`$GAME$.png` / `<sysTag>.png`) -> bezel por defecto.
+- Funciones de scraping masivo y al vuelo conectadas con los repositorios oficiales de The Bezel Project.
+
+### 3. Sistema de Control y Hotkeys de Salida
+- Servicio en segundo plano / Overlay táctil flotante o listener de Gamepad (Android Gamepad API / KeyEvents).
+- Detección de combinación de teclas de pulsación simultánea (ej. botón Select + Start durante X segundos, o combinación personalizable guardada en SharedPreferences).
+- Acción limpia de cierre del proceso de emulación (`finish()`, `ActivityManager.killBackgroundProcesses()` o envío de intent de parada).
+
+### 4. Interfaz de Usuario (Jetpack Compose & M3)
+- Pantalla de configuración de Intent y reglas de ES-DE.
+- Pantalla de Scraper de Bezels (por juego y por sistema con indicador de progreso).
+- Pantalla de configuración de combinaciones de botones para salida de juegos y respuesta háptica.

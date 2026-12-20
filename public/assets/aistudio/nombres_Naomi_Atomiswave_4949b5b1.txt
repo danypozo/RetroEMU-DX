@@ -1,0 +1,124 @@
+================================================================================
+              EQUIVALENCIAS DE ROMS DE SEGA NAOMI / ATOMISWAVE
+================================================================================
+CÓDIGO ROM       | NOMBRE REAL / TÍTULO OFICIAL
+--------------------------------------------------------------------------------
+18wheelr         | 18 Wheeler: American Pro Trucker
+airlinep         | Airline Pilots
+akatsukibk       | Akatsuki Blitzkampf Ausf. Achse
+alienfnt         | Alien Front
+anmlbskt         | Animal Basket / Hustle! Tamaire Kyousou
+asiclr           | Asian Dynamite / Dynamite Deka EX
+azumanga         | Azumanga Daioh Puzzle Bobble
+beachspi         | Beach Spikers
+bdrdown          | Border Down
+capsnk           | Capcom vs. SNK: Millennium Fight 2000
+capsnka          | Capcom vs. SNK: Millennium Fight 2000 (Rev A)
+cfield           | Chaos Field
+chocomk          | Musapey's Choco Marker
+cleoftp          | Cleopatra Fortune Plus
+confmiss         | Confidential Mission
+cspike           | Cannon Spike / Gunspike
+crzytaxi         | Crazy Taxi
+cvs2             | Capcom vs. SNK 2: Millionaire Fighting 2001
+cvsgd            | Capcom vs. SNK: Millennium Fight 2000 Pro
+deathcox         | Death Crimson OX
+demofist         | Demolish Fist (Atomiswave)
+dirtypig         | Dirty Pigskin Football (Atomiswave)
+doa2             | Dead or Alive 2
+doa2m            | Dead or Alive 2 Millennium
+dolphin          | Dolphin Blue (Atomiswave)
+dybb99           | Dynamite Baseball '99
+dybbnao          | Dynamite Baseball NAOMI
+dygolf           | Dynamic Golf / Virtua Golf
+f355             | Ferrari F355 Challenge
+f355twin         | Ferrari F355 Challenge (Twin)
+fotns            | Fist of the North Star / Hokuto no Ken (Atomiswave)
+ftspeed          | Faster Than Speed (Atomiswave)
+ggram2           | Giant Gram 2: All Japan Pro Wrestling
+ggx              | Guilty Gear X
+ggxx             | Guilty Gear XX
+ggxxac           | Guilty Gear XX Accent Core
+ggxxrl           | Guilty Gear XX #Reload
+ggxxsla          | Guilty Gear XX Slash
+gundmct          | Mobile Suit Gundam: Federation vs. Zeon
+gundmgd          | Mobile Suit Gundam: Federation vs. Zeon DX
+gunsur2          | Gun Survivor 2: Biohazard Code: Veronica
+guiltyis         | Guilty Gear Isuka (Atomiswave)
+heavyme          | Heavy Metal: Geomatrix
+hmgeo            | Heavy Metal: Geomatrix
+hod2             | The House of the Dead 2
+ikaruga          | Ikaruga
+illvelo          | Illmatic Envelope / Illvelo
+initd            | Initial D: Arcade Stage
+initdv2          | Initial D: Arcade Stage Ver. 2
+initdv3          | Initial D: Arcade Stage Ver. 3
+jambo            | Jambo! Safari
+jingystm         | Jingi Storm: The Arcade
+karous           | Karous
+kofnw            | The King of Fighters Neowave (Atomiswave)
+kofxi            | The King of Fighters XI (Atomiswave)
+kov7sprt         | Knights of Valour: The Seven Spirits (Atomiswave)
+lupinsho         | Lupin The Third: The Shooting
+lupintyp         | Lupin The Third: The Typing
+mamoru           | Mamoru-kun wa Norowarete Shimatta!
+maxspeed         | Maximum Speed (Atomiswave)
+meltyb           | Melty Blood: Act Cadenza
+meltyba          | Melty Blood: Act Cadenza Ver. A
+meltybb          | Melty Blood: Act Cadenza Ver. B
+mbaa             | Melty Blood: Actress Again
+monkeyba         | Monkey Ball
+mslug6           | Metal Slug 6 (Atomiswave)
+mvsc2            | Marvel vs. Capcom 2: New Age of Heroes
+ngbc             | NeoGeo Battle Coliseum (Atomiswave)
+ninjaslt         | Ninja Assault
+outtrigg         | OutTrigger
+pjustic          | Project Justice / Moero! Justice Gakuen
+powersto         | Power Stone
+pstone2          | Power Stone 2
+psyvar2          | Psyvariar 2: The Will To Fabricate
+puyoda           | Puyo Puyo Da!
+puyofev          | Puyo Pop Fever
+quizqgd          | Quiz Aa! Megami-sama
+radirgy          | Radirgy
+radirgyn         | Radirgy Noa
+rangrmsn         | Ranger Mission (Atomiswave)
+rumblef          | The Rumble Fish (Atomiswave)
+rumblef2         | The Rumble Fish 2 (Atomiswave)
+salmankt         | Salaryman Kintaro (Atomiswave)
+samba            | Samba De Amigo
+samsptk          | Samurai Shodown VI / Samurai Spirits Tenkaichi Kenkakuden (Atomiswave)
+senko            | Senko no Ronde
+senkosp          | Senko no Ronde Special
+shangril         | Dengen Tenshi Taisen Janshi Shangri-La
+shikigam         | Shikigami no Shiro II / The Castle of Shikigami II
+slashout         | Slashout
+smarinef         | Sega Marine Fishing
+sotsugyo         | Sotsugyo Shousho
+spawn            | Spawn: In the Demon's Hand
+spkrbtl          | Spikers Battle
+sportsj          | Sports Jam
+kovsh            | Knights of Valour: Seven Spirits
+ss2005           | Super Shanghai 2005
+starseek         | Dokidoki Idol Star Seeker
+strkfgtr         | Strike Fighter
+sushi            | Sushi Bar (Atomiswave)
+tetkiwam         | Tetris Kiwamemichi
+toyfight         | Toy Fighter
+trizeal          | Trizeal
+undefeat         | Under Defeat
+usagui           | Usagi: Yasei no Touhai
+vf4              | Virtua Fighter 4
+vf4evo           | Virtua Fighter 4: Evolution
+vf4ft            | Virtua Fighter 4: Final Tuned
+vtennis          | Virtua Tennis / Power Smash
+vtennis2         | Virtua Tennis 2 / Power Smash 2
+vstriker         | Virtua Striker 2 Ver. 2000
+vstrik3          | Virtua Striker 3
+watrsim          | Extreme Hunting (Atomiswave)
+wrungp           | Wave Runner GP
+wwfroyal         | WWF Royal Rumble
+xtrmhunt         | Extreme Hunting (Atomiswave)
+xtrmhnt2         | Extreme Hunting 2 (Atomiswave)
+zeroigar         | Zero Gunner 2
+zombrvn          | Zombie Revenge

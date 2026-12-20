@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Gamepad Body -->
+    <path
+        android:fillColor="#88C0D0"
+        android:pathData="M22,34 h64 c8,0 14,6 14,14 v12 c0,12 -10,22 -22,22 c-6,0 -11,-3 -14,-7 l-6,-8 h-8 l-6,8 c-3,4 -8,7 -14,7 c-12,0 -22,-10 -22,-22 v-12 c0,-8 6,-14 14,-14 z" />
+        
+    <!-- Inner Body Accent -->
+    <path
+        android:fillColor="#2E3440"
+        android:pathData="M26,38 h56 c5,0 9,4 9,9 v10 c0,9 -7,16 -16,16 c-4,0 -8,-2 -10,-5 l-6,-8 h-10 l-6,8 c-2,3 -6,5 -10,5 c-9,0 -16,-7 -16,-16 v-10 c0,-5 4,-9 9,-9 z" />
+
+    <!-- D-Pad -->
+    <path
+        android:fillColor="#EBCB8B"
+        android:pathData="M38,46 h-4 v-4 h-4 v4 h-4 v4 h4 v4 h4 v-4 h4 z" />
+
+    <!-- Action Buttons -->
+    <path
+        android:fillColor="#A3BE8C"
+        android:pathData="M76,46 m-2.5,0 a2.5,2.5 0 1,0 5,0 a2.5,2.5 0 1,0 -5,0" />
+    <path
+        android:fillColor="#BF616A"
+        android:pathData="M70,52 m-2.5,0 a2.5,2.5 0 1,0 5,0 a2.5,2.5 0 1,0 -5,0" />
+    <path
+        android:fillColor="#D08770"
+        android:pathData="M82,52 m-2.5,0 a2.5,2.5 0 1,0 5,0 a2.5,2.5 0 1,0 -5,0" />
+    <path
+        android:fillColor="#B48EAD"
+        android:pathData="M76,58 m-2.5,0 a2.5,2.5 0 1,0 5,0 a2.5,2.5 0 1,0 -5,0" />
+
+    <!-- Start / Select Buttons -->
+    <path
+        android:fillColor="#D8DEE9"
+        android:pathData="M48,58 h4 v2 h-4 z M56,58 h4 v2 h-4 z" />
+</vector>

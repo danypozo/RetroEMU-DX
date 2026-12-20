@@ -1,0 +1,8 @@
+RetroEMU Deluxe v2.0.27 (versionCode 47)
+APK: retroemu.apk
+SHA-256: 5bb71256eeca5f405f3d9310b1991f3be35e44b9ad7dacdf9aa9bd03f95dd82c
+Nucleos Libretro incluidos: 28/28 (arm64-v8a)
+Ubicaciones de salida:
+- output/retroemu.apk
+- download/retroemu.apk
+- app/build/outputs/apk/debug/app-debug.apk

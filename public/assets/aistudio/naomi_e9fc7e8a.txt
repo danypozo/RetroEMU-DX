@@ -1,0 +1,160 @@
+================================================================================
+                    EQUIVALENCIAS DE ROMS DE SEGA NAOMI
+================================================================================
+CÓDIGO ROM       | NOMBRE REAL / TÍTULO OFICIAL (NAOMI)
+--------------------------------------------------------------------------------
+18wheelr         | 18 Wheeler: American Pro Trucker
+18wheels         | 18 Wheeler: American Pro Trucker (Standard)
+18wheelt         | 18 Wheeler: American Pro Trucker (Twin)
+airlinep         | Airline Pilots
+alpilota         | Airline Pilots (Rev A)
+alpiltdx         | Airline Pilots (Deluxe)
+akatsuki         | Akatsuki Blitzkampf Ausf. Achse
+akatsukibk       | Akatsuki Blitzkampf Ausf. Achse
+alienfnt         | Alien Front
+alienfnta        | Alien Front (Rev A)
+alienfntt        | Alien Front (Rev T)
+anmlbskt         | Animal Basket
+asiclr           | Asian Dynamite / Dynamite Deka EX
+azumanga         | Azumanga Daioh Puzzle Bobble
+bdrdown          | Border Down
+capsnk           | Capcom vs. SNK: Millennium Fight 2000
+capsnka          | Capcom vs. SNK: Millennium Fight 2000 (Rev A)
+capsnkb          | Capcom vs. SNK: Millennium Fight 2000 (Rev B)
+cfield           | Chaos Field
+chocomk          | Musapey's Choco Marker
+cleoftp          | Cleopatra Fortune Plus
+confmiss         | Confidential Mission
+crackndj         | Crackin' DJ
+crackdj2         | Crackin' DJ Part 2
+crzytaxi         | Crazy Taxi
+cspike           | Cannon Spike / Gunspike
+cvs2             | Capcom vs. SNK 2: Millionaire Fighting 2001
+cvs2gd           | Capcom vs. SNK 2: Millionaire Fighting 2001 (GD-ROM)
+cvsgd            | Capcom vs. SNK: Millennium Fight 2000 Pro
+deathcox         | Death Crimson OX
+deathcoxa        | Death Crimson OX (USA)
+derbyoc          | Derby Owners Club
+derbyoc2         | Derby Owners Club II
+derbyocw         | Derby Owners Club World Edition
+doa2             | Dead or Alive 2
+doa2m            | Dead or Alive 2 Millennium
+dogwalk          | Dog Walking
+dybb99           | Dynamite Baseball '99
+dybbnao          | Dynamite Baseball NAOMI
+dygolf           | Dynamic Golf / Virtua Golf
+exzeus           | ExZeus
+f355             | Ferrari F355 Challenge
+f355twin         | Ferrari F355 Challenge (Twin)
+f355twn2         | Ferrari F355 Challenge 2
+ggram2           | Giant Gram 2: All Japan Pro Wrestling
+ggx              | Guilty Gear X
+ggxx             | Guilty Gear XX
+ggxxac           | Guilty Gear XX Accent Core
+ggxxrl           | Guilty Gear XX #Reload
+ggxxsla          | Guilty Gear XX Slash
+gram2000         | Giant Gram 2000: All Japan Pro Wrestling 3
+gundmct          | Mobile Suit Gundam: Federation vs. Zeon
+gundmgd          | Mobile Suit Gundam: Federation vs. Zeon DX
+gunsur2          | Gun Survivor 2: Biohazard Code: Veronica
+gunsur2j         | Gun Survivor 2: Biohazard Code: Veronica (Japan)
+gwing2           | Giga Wing 2
+heavyme          | Heavy Metal: Geomatrix
+hmgeo            | Heavy Metal: Geomatrix
+hod2             | The House of the Dead 2
+hod2o            | The House of the Dead 2 (Original)
+hod2p            | The House of the Dead 2 (Prototype)
+ikaruga          | Ikaruga
+illvelo          | Illvelo / Illmatic Envelope
+inuyasha         | InuYasha: Feudal Fairy Tale
+jambo            | Jambo! Safari
+jingystm         | Jingi Storm: The Arcade
+karous           | Karous
+kick4csh         | Kick '4' Cash
+kurucham         | Kurukuru Chameleon
+lakeybrd         | La Keyboardxyu
+lupinsho         | Lupin The Third: The Shooting
+lupintyp         | Lupin The Third: The Typing
+mamoru           | Mamoru-kun wa Norowarete Shimatta!
+marstv           | Mars TV
+mbaa             | Melty Blood: Actress Again
+mbaaa            | Melty Blood: Actress Again (Ver. A)
+meltyb           | Melty Blood: Act Cadenza
+meltyba          | Melty Blood: Act Cadenza (Ver. A)
+meltybb          | Melty Blood: Act Cadenza (Ver. B)
+meltyb2          | Melty Blood: Act Cadenza Ver. B2
+moeru            | Moeru Casinyo
+monkeyba         | Monkey Ball
+mslug6           | Metal Slug 6
+mvsc2            | Marvel vs. Capcom 2: New Age of Heroes
+mvsc2u           | Marvel vs. Capcom 2: New Age of Heroes (USA)
+ninjaslt         | Ninja Assault
+ninjaslta        | Ninja Assault (Asia)
+ninjasltj        | Ninja Assault (Japan)
+ninjasltu        | Ninja Assault (USA)
+noukone          | Noukone Puzzle Takoron
+outtrigg         | OutTrigger
+pjustic          | Project Justice / Moero! Justice Gakuen
+pokasuka         | Pokasuka Ghost!
+powersto         | Power Stone
+pstone2          | Power Stone 2
+psyvar2          | Psyvariar 2: The Will To Fabricate
+puyoda           | Puyo Puyo Da!
+puyofev          | Puyo Pop Fever
+puyofevp         | Puyo Pop Fever (Prototype)
+quizqgd          | Quiz Aa! Megami-sama
+radirgy          | Radirgy
+radirgyn         | Radirgy Noa
+ringout          | Ring Out 4x4
+samba            | Samba De Amigo
+samba2k          | Samba De Amigo Ver. 2000
+senko            | Senko no Ronde
+senkoo           | Senko no Ronde (Original)
+senkosp          | Senko no Ronde Special
+sfz3ugd          | Street Fighter Zero 3 Upper
+shaktamb         | Shakatto Tambourine
+shangril         | Dengen Tenshi Taisen Janshi Shangri-La
+shikgam2         | The Castle of Shikigami II
+shootopl         | Shootout Pool
+shootplm         | Shootout Pool The Medal
+sl2007           | Shooting Love 2007: Exzeal
+slashout         | Slashout
+smarinef         | Sega Marine Fishing
+sotsugyo         | Sotsugyo Shousho
+spawn            | Spawn: In the Demon's Hand
+spkrbtl          | Spikers Battle
+sportsj          | Sports Jam
+ss2005           | Super Shanghai 2005
+sstrkfgt         | Sega Strike Fighter
+starseek         | Dokidoki Idol Star Seeker
+strkfgtr         | Sega Strike Fighter (Rev A)
+suchie3          | Idol Janshi Suchie-Pai III
+suprgolf         | Super Major League
+tetkiwam         | Tetris Kiwamemichi
+tokyobus         | Tokyo Bus Guide
+totd             | The Typing of the Dead
+touchde          | Touch de Uno!
+touchde2         | Touch de Uno! 2
+touchzun         | Touch de Zunou
+toyfight         | Toy Fighter
+trizeal          | Trizeal
+undefeat         | Under Defeat
+usagui           | Usagi: Yasei no Touhai
+virnba           | Virtua NBA
+virnbaa          | Virtua NBA (USA)
+virnbap          | Virtua NBA (Prototype)
+vonot            | Cyber Troopers Virtual-On: Oratorio Tangram
+vstrik2          | Virtua Striker 2 Ver. 2000
+vstriker         | Virtua Striker 2 Ver. 2000 (Rev C)
+vtenis2c         | Virtua Tennis 2 / Power Smash 2 (Cartridge)
+vtennis          | Virtua Tennis / Power Smash
+vtennisa         | Virtua Tennis / Power Smash (Cartridge)
+vtennisg         | Virtua Tennis / Power Smash (GD-ROM)
+vtennis2         | Virtua Tennis 2 / Power Smash 2
+wldkicks         | World Kicks
+wrungp           | Wave Runner GP
+wwfroyal         | WWF Royal Rumble
+zeroigar         | Zero Gunner 2
+zombrvn          | Zombie Revenge
+zombrvne         | Zombie Revenge (Export)
+zombrvno         | Zombie Revenge (Original)
